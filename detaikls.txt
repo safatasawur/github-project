@@ -1,0 +1,42 @@
+HTML Skeleton
+
+Input box for the username
+
+Search button
+
+A container to display results
+
+JavaScript Logic
+
+Get the value from the input when the button is clicked
+
+Use fetch to call GitHub’s API:
+
+https://api.github.com/users/{username}
+
+
+Convert the response with .json()
+
+Display:
+
+Name
+
+Avatar image
+
+Public repos count
+
+Followers/following count
+
+Link to profile
+
+Error Handling
+
+If user not found → show a friendly error message
+
+If network fails → show “Network error”
+
+Extra Practice
+
+Show a loading spinner while fetching
+
+Clear previous results before showing new ones
