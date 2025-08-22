@@ -56,9 +56,28 @@ async function getData() {
      const name= document.createElement('h3')
      name.classList.add('name-user')
      name.textContent= data.name
-     basicInfoData.append(name)
-    basicInfoData.append(link)
+     const bio = data.bio
+     console.log('bio:',bio);
+     const userBio = document.createElement('p')
+     userBio.classList.add('userbio')
+     userBio.textContent= `Bio: ${bio}`
+     const locationdiv= document.createElement('div')
+     locationdiv.classList.add('location-div')
+    const locationOfUser = data.location
+    console.log('location:',locationOfUser);
+    
+    const userLocation= document.createElement('p')
+    userLocation.textContent=locationOfUser
+     const LocationIcon = document.createElement('i')
+     LocationIcon.classList.add('fa-solid', 'fa-location-dot','location-icon', 'icon')
+     locationdiv.append(LocationIcon,userLocation)
+     
+     basicInfoData.append(name,userBio,locationdiv,link)
+    // basicInfoData.append(link)
      basicInfodiv.append(profilePic,basicInfoData)
+
+
+
      const userStats = document.createElement('div')
      userStats.classList.add('user-stats')   
      

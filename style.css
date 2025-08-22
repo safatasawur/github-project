@@ -130,3 +130,12 @@ button:hover {
     font-weight: bold;
     color: #0077ff;
 }
+.location-div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap:5px;
+}
+.icon{
+    margin: auto;
+}
